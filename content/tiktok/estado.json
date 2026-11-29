@@ -75,15 +75,19 @@
     {
       "dia": "2026-11-28",
       "slug": "019-como-te-sientes"
+    },
+    {
+      "dia": "2026-11-29",
+      "slug": "020-temporada-kimchi"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-11-28T08:23:04.513Z",
+  "at": "2026-11-29T07:54:41.542Z",
   "ultimo": {
-    "dia": "2026-11-28",
-    "slug": "019-como-te-sientes",
-    "publish_id": "p_inbox_url~v2.7713134291101976597",
+    "dia": "2026-11-29",
+    "slug": "020-temporada-kimchi",
+    "publish_id": "p_inbox_url~v2.7713497985077807110",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
