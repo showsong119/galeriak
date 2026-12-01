@@ -207,7 +207,28 @@ footer a{color:var(--navy)}
 .err b{font-size:15px}
 .ex{font-family:var(--ko);font-size:16px;color:var(--ink)}
 .ex s{color:var(--bad)}
-@media (max-width:820px){.tables,.err{grid-template-columns:minmax(0,1fr)}.guide{padding:20px}}
+/* Guía de estudio fija (HTML estático, fuera de #page: siempre visible para lectores y buscadores) */
+.cbtg-wrap{padding-top:0}
+.cbtg ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px}
+.cbtg h4{font-size:15px;margin:0;color:var(--ink)}
+.cbtg .kg{background:var(--navy-soft);border-left:4px solid var(--navy);border-radius:0 12px 12px 0;padding:18px 20px;display:flex;flex-direction:column;gap:12px}
+.cbtg .kg h4{margin-top:6px}
+.cbtg .kg .tbl{background:var(--sheet);border-radius:10px}
+.cbtg .kg td{vertical-align:top;font-size:14px;color:var(--ink)}
+.cbtg .kg td:first-child{font-family:var(--ko);font-weight:700;white-space:nowrap}
+.cbtg .kg td .ko{display:block}
+.cbtg .kg td small{color:var(--muted)}
+.cbtg em{font-family:var(--ko);font-style:normal;color:var(--ink)}
+.cbtg .kg .ko{word-break:keep-all}
+@media (max-width:600px){
+  .cbtg .kg thead{display:none}
+  .cbtg .kg table,.cbtg .kg tbody,.cbtg .kg tr,.cbtg .kg td{display:block;width:100%}
+  .cbtg .kg tr{padding:12px 14px;border-bottom:1px solid var(--line)}
+  .cbtg .kg tr:last-child{border-bottom:0}
+  .cbtg .kg td{border:0;padding:3px 0}
+  .cbtg .kg td:first-child{font-size:16px;color:var(--navy)}
+}
+@media (max-width:820px){.tables,.err{grid-template-columns:minmax(0,1fr)}.guide{padding:20px}.cbtg .kg{padding:14px}.cbtg .kg td:first-child{white-space:normal}}
 @media (max-width:820px){
   .intro,.res-top,.exam,.info,.two{grid-template-columns:minmax(0,1fr)}
   .side{position:static}
@@ -264,6 +285,96 @@ footer a{color:var(--navy)}
 <li><a href="/guias/plan-estudio-topik/">Plan de estudio para el TOPIK</a> · <a href="/guias/topik-mexico/">TOPIK en México</a></li>
 </ul>
 </section></div>
+<!-- Guía de estudio en HTML estático. Va fuera de #page para que el examen no la reemplace: siempre está en el DOM inicial. -->
+<div class="wrap gut cbtg-wrap">
+<article class="sheet guide cbtg" id="guia-simulacro">
+  <header>
+    <div class="eyebrow n">Guía de estudio</div>
+    <h2>Guía y análisis del simulacro TOPIK (CBT) en línea</h2>
+    <p style="margin-top:10px">Prepararse para el <strong>TOPIK (Test of Proficiency in Korean)</strong> exige mucho más que memorizar listas aisladas de vocabulario: hay que entender qué evalúa cada tipo de pregunta, administrar el tiempo y reconocer los patrones gramaticales que se repiten. Este simulacro gratuito por computadora de <strong>GaleríaK</strong> está pensado para hispanohablantes: te permite medir tu nivel en condiciones parecidas a las de un examen antes de inscribirte a la convocatoria oficial en México o en Latinoamérica. Es una prueba de práctica no oficial, con preguntas originales escritas por nuestro equipo.</p>
+  </header>
+
+  <section>
+    <h3>1. Qué evalúa cada sección del simulacro</h3>
+    <p>Cada intento tiene 30 preguntas en 30 minutos, divididas en tres secciones que se presentan en este orden. Dentro de cada sección las preguntas van de menor a mayor nivel, igual que en el examen oficial.</p>
+    <ul>
+      <li><strong>Vocabulario y gramática (12 preguntas):</strong> elegir la partícula correcta (<em>은/는, 이/가, 에/에서, (으)로</em>), la terminación verbal o el conector que une dos oraciones. El error más frecuente de los hispanohablantes es traducir literalmente desde el español en lugar de fijarse en la relación lógica entre la primera y la segunda parte de la oración: causa, contraste, condición o intención.</li>
+      <li><strong>Lectura (6 a 12 preguntas, según el nivel):</strong> mensajes de texto, anuncios, horarios y avisos de la vida diaria en Corea en los niveles básicos; textos de opinión, noticias y artículos sobre sociedad o ciencia en los avanzados. En los textos cortos sirve la lectura rápida (<em>skimming</em>) para encontrar fechas, precios o requisitos. En los largos debes inferir la intención del autor y descartar opciones que exageran o contradicen parte del texto.</li>
+      <li><strong>Comprensión auditiva (6 a 12 preguntas, según el nivel):</strong> diálogos y anuncios que escuchas en el navegador. Cada audio se puede reproducir dos veces: la primera para la idea general y la segunda para el detalle que pide la pregunta.</li>
+    </ul>
+    <p>La <strong>prueba de nivel completa</strong> mezcla preguntas de los niveles 1 a 6 (12 de vocabulario, 10 de lectura y 8 de audio). Las modalidades <strong>Básico</strong>, <strong>Intermedio</strong> y <strong>Avanzado</strong> usan solo preguntas de dos niveles para que practiques el que estás preparando.</p>
+  </section>
+
+  <section class="kg">
+    <h3>2. Puntos clave de gramática de este simulacro</h3>
+    <p>Estas estructuras aparecen en las preguntas de nuestro banco. Repásalas antes de empezar, según la modalidad que vayas a presentar.</p>
+
+    <h4>Básico · TOPIK I (niveles 1 y 2)</h4>
+    <div class="tbl"><table>
+      <thead><tr><th>Estructura</th><th>Significado y uso</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td>N에서</td><td>Marca el lugar donde se realiza una acción («en»). Con verbos de movimiento indica el origen («de, desde»).</td><td><span class="ko">도서관에서 책을 읽어요.</span><small>Leo libros en la biblioteca.</small></td></tr>
+        <tr><td>-(으)ㄹ 거예요</td><td>Futuro o plan («voy a…»). Suele ir con 내일 (mañana) o 주말에 (el fin de semana).</td><td><span class="ko">내일 친구를 만날 거예요.</span><small>Mañana voy a ver a mi amigo.</small></td></tr>
+        <tr><td>-고 싶다</td><td>Deseo de hacer algo («querer + verbo»). Para hablar del deseo de otra persona se usa -고 싶어하다.</td><td><span class="ko">주말에 영화를 보고 싶어요.</span><small>Quiero ver una película el fin de semana.</small></td></tr>
+        <tr><td>-아도/어도 되다</td><td>Pedir o dar permiso («¿se puede…?», «puedes…»).</td><td><span class="ko">여기에서 사진을 찍어도 돼요?</span><small>¿Puedo tomar fotos aquí?</small></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Intermedio · TOPIK II (niveles 3 y 4)</h4>
+    <div class="tbl"><table>
+      <thead><tr><th>Estructura</th><th>Significado y uso</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td>-(으)니까</td><td>Da una razón antes de un consejo, una orden o una sugerencia («como…, entonces…»). Con órdenes no se usa -아서/어서.</td><td><span class="ko">비가 오니까 우산을 가져가세요.</span><small>Como llueve, lleva paraguas.</small></td></tr>
+        <tr><td>-다가</td><td>Una acción se interrumpe o cambia por otra («estaba… y entonces…»).</td><td><span class="ko">책을 읽다가 잠이 들었어요.</span><small>Estaba leyendo y me quedé dormido.</small></td></tr>
+        <tr><td>-는 바람에</td><td>Causa inesperada que provoca un resultado negativo («por culpa de que…»).</td><td><span class="ko">갑자기 비가 오는 바람에 옷이 다 젖었어요.</span><small>Por la lluvia repentina se me mojó toda la ropa.</small></td></tr>
+        <tr><td>-(으)ㄹ 뿐만 아니라</td><td>Añade información («no solo…, sino también…»). Muy común en TOPIK II.</td><td><span class="ko">이 식당은 음식이 맛있을 뿐만 아니라 값도 싸요.</span><small>En este restaurante la comida no solo es rica, también es barata.</small></td></tr>
+      </tbody>
+    </table></div>
+
+    <h4>Avanzado · TOPIK II (niveles 5 y 6)</h4>
+    <div class="tbl"><table>
+      <thead><tr><th>Estructura</th><th>Significado y uso</th><th>Ejemplo</th></tr></thead>
+      <tbody>
+        <tr><td>-(으)ㄴ 채로</td><td>Hacer algo manteniendo un estado anterior («con… puesto», «tal como estaba»).</td><td><span class="ko">너무 피곤해서 옷을 입은 채로 잠이 들었다.</span><small>Estaba tan cansado que se durmió con la ropa puesta.</small></td></tr>
+        <tr><td>아무리 -더라도</td><td>Concesión fuerte («por más que…, aun así…»).</td><td><span class="ko">아무리 바쁘더라도 식사는 거르지 마세요.</span><small>Por más ocupado que estés, no te saltes comidas.</small></td></tr>
+        <tr><td>-기 마련이다</td><td>Algo que ocurre de forma natural o inevitable («es natural que…»). Frecuente en textos de opinión.</td><td><span class="ko">꾸준히 준비하면 좋은 결과가 나오기 마련이다.</span><small>Si te preparas con constancia, es natural obtener buenos resultados.</small></td></tr>
+        <tr><td>N은/는커녕</td><td>No ocurre lo esperado y además pasa lo contrario («lejos de…»).</td><td><span class="ko">그는 사과는커녕 오히려 화를 냈다.</span><small>Lejos de disculparse, se enojó.</small></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h3>3. Estrategia paso a paso para mejorar tu puntaje</h3>
+    <ol>
+      <li><strong>Simula las condiciones reales desde el primer minuto.</strong> No uses traductores, diccionarios ni apuntes mientras corre el reloj. El objetivo es saber cuánto rindes de verdad bajo presión.</li>
+      <li><strong>No te quedes atorado en las primeras preguntas.</strong> Tienes un minuto por pregunta en promedio. Si dudas entre dos opciones por más de 45 segundos, marca tu mejor intuición, señala la pregunta con la bandera y sigue: necesitarás ese tiempo para los textos largos del final.</li>
+      <li><strong>Analiza tus errores por tipo, no solo por puntaje.</strong> Al terminar, revisa si fallaste por vocabulario desconocido, por confundir conectores o por falta de tiempo. Anota en un cuaderno de errores (<em>오답노트</em>) la oración completa en la que fallaste y la explicación correcta.</li>
+      <li><strong>Vuelve a presentar el simulacro después de unas dos semanas.</strong> El examen elige primero las preguntas que menos has visto, así que tu segundo intento tendrá preguntas distintas: es una buena forma de comprobar si lo que estudiaste ya pasó a tu memoria a largo plazo.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h3>4. Puntajes y niveles del certificado TOPIK</h3>
+    <p>El certificado TOPIK tiene una vigencia de <strong>2 años</strong> desde la publicación de resultados. Se usa para solicitar becas como la GKS (Global Korea Scholarship), para ingresar a universidades coreanas y en algunos trámites de visa de trabajo o residencia en Corea.</p>
+    <ul>
+      <li><strong>TOPIK I · nivel 1 (1급):</strong> de 80 a 139 puntos (de 200). Saludos, compras y conversaciones cotidianas sencillas.</li>
+      <li><strong>TOPIK I · nivel 2 (2급):</strong> de 140 a 200 puntos. Trámites básicos en bancos u hospitales y opiniones sencillas.</li>
+      <li><strong>TOPIK II · nivel 3 (3급):</strong> de 120 a 149 puntos (de 300). Te desenvuelves solo en la vida diaria y entiendes textos sociales básicos.</li>
+      <li><strong>TOPIK II · nivel 4 (4급):</strong> de 150 a 189 puntos. Es el nivel que piden muchas universidades coreanas para licenciatura.</li>
+      <li><strong>TOPIK II · nivel 5 (5급) y nivel 6 (6급):</strong> de 190 a 229 puntos (nivel 5) y de 230 a 300 puntos (nivel 6). Dominio profesional y académico.</li>
+    </ul>
+    <p>Los requisitos de cada beca, universidad o visa cambian cada año: confírmalos en la convocatoria y en <a href="https://www.topik.go.kr" target="_blank" rel="noopener" style="color:var(--navy);font-weight:600">topik.go.kr</a>.</p>
+  </section>
+
+  <section>
+    <h3>5. Preguntas frecuentes</h3>
+    <h4>¿En qué se diferencia el TOPIK por computadora (CBT) del examen en papel (PBT)?</h4>
+    <p>Los niveles y la validez del certificado son los mismos. En la modalidad CBT (Computer-Based Test) lees los textos, escuchas los audios y eliges tus respuestas en una computadora dentro de una sede autorizada, en lugar de rellenar una hoja de respuestas (OMR). No todas las sedes ofrecen CBT: revisa en topik.go.kr qué formato hay en tu país.</p>
+    <h4>¿Puedo usar este simulacro si estudio coreano por mi cuenta?</h4>
+    <p>Sí. Al terminar ves la respuesta correcta de cada pregunta con una explicación en español, para que entiendas por qué es correcta y por qué las demás opciones no encajan en el contexto. Para seguir estudiando, revisa nuestras guías de <a href="/guias/particulas-coreanas/" style="color:var(--navy);font-weight:600">partículas coreanas</a> y el <a href="/guias/plan-estudio-topik/" style="color:var(--navy);font-weight:600">plan de estudio para el TOPIK</a>.</p>
+  </section>
+</article>
+</div>
 <footer class="gut">Prueba de práctica no oficial con preguntas originales. GaleríaK no está afiliada al NIIED ni al examen TOPIK.<br><a href="/">GaleríaK</a> · <a href="/privacidad/">Política de Privacidad</a> · <a href="/terminos/">Términos y Condiciones</a> · <a href="/#reglas">Reglas</a></footer>
 
 <script>
