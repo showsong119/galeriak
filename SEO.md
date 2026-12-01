@@ -66,10 +66,14 @@
 | 8 | lightstick-kpop | qué es un lightstick y cómo conectarlo | K-Pop | ✅ 2026-11-17 |
 | 9 | aprender-coreano-gratis | cómo aprender coreano gratis desde cero | Coreano | ✅ 2026-11-24 |
 | 10 | manchas-skincare-coreano | skincare coreano para manchas | K-Beauty | ✅ 2026-11-24 |
-| 11 | comida-coreana-mexico | comida coreana para principiantes (qué pedir) | Corea | ⏳ |
-| 12 | beca-gks-mexico | beca GKS México requisitos (solo con fuentes oficiales) | Coreano | ⏳ |
+| 11 | comida-coreana-mexico | comida coreana para principiantes (qué pedir) | Corea | ✅ 2026-12-01 |
+| 12 | beca-gks-mexico | beca GKS México requisitos (solo con fuentes oficiales) | Coreano | ✅ 2026-12-01 |
 | 13 | centella-asiatica | centella asiática para qué sirve en la cara | K-Beauty | ⏳ |
 | 14 | mascarillas-coreanas | mascarillas coreanas de tela: cómo usarlas y cada cuánto | K-Beauty | ⏳ |
 | 15 | viajar-corea-mexico | requisitos para viajar a Corea del Sur desde México (K-ETA, solo fuentes oficiales: Embajada de México en Corea / Embajada de Corea en México) | Corea | ⏳ |
+| 16 | ceramidas-skincare | ceramidas para qué sirven en la piel | K-Beauty | ⏳ |
+| 17 | barrio-coreano-cdmx | barrio coreano CDMX / Pequeño Seúl Zona Rosa (sin inventar tiendas ni precios) | Corea | ⏳ |
+| 18 | kimchi-casero | cómo hacer kimchi casero (ingredientes que se consiguen en México) | Corea | ⏳ |
 <!-- 2026-11-24 추가 근거: 13 = El Universal·Excélsior(mx)가 '센텔라란 무엇·어디에 좋은가' 기사를 따로 냄 / 14 = Grazia México·UnoTV가 '마스크팩 사용법' 기사를 냄 / 15 = 멕시코 외교부(embamex.sre.gob.mx/corea)에 K-ETA 안내 공지가 있을 만큼 문의가 많음 -->
+<!-- 2026-12-01 추가 근거: 16 = L'Oréal Paris México(loreal-paris.com.mx)가 '¿Qué son las ceramidas?' 페이지를 따로 운영 / 17 = Excélsior·Chilango(mx)가 '¿Dónde está el barrio coreano en CDMX?'·코리안 슈퍼 기사를 반복 게재 / 18 = Cookpad México·Vitamix México에 kimchi 레시피 페이지가 있고 스페인어 '¿cómo hacer kimchi?' 기사가 많음 -->
 백로그가 3편 이하로 남으면 예약 작업이 SEO.md 1장 규칙에 맞는 새 주제를 아래에 추가한다(검색 수요 근거를 한 줄로).
