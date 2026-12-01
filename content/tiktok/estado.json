@@ -83,15 +83,19 @@
     {
       "dia": "2026-11-30",
       "slug": "021-familia-kdrama"
+    },
+    {
+      "dia": "2026-12-01",
+      "slug": "022-existir-tener"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-11-30T08:56:40.218Z",
+  "at": "2026-12-01T16:35:30.007Z",
   "ultimo": {
-    "dia": "2026-11-30",
-    "slug": "021-familia-kdrama",
-    "publish_id": "p_inbox_url~v2.7713885376658393094",
+    "dia": "2026-12-01",
+    "slug": "022-existir-tener",
+    "publish_id": "p_inbox_url~v2.7714374884511451137",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
