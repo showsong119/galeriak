@@ -87,15 +87,19 @@
     {
       "dia": "2026-12-01",
       "slug": "022-existir-tener"
+    },
+    {
+      "dia": "2026-12-02",
+      "slug": "023-cumpleanos-bias"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-01T16:35:30.007Z",
+  "at": "2026-12-02T21:59:09.187Z",
   "ultimo": {
-    "dia": "2026-12-01",
-    "slug": "022-existir-tener",
-    "publish_id": "p_inbox_url~v2.7714374884511451137",
+    "dia": "2026-12-02",
+    "slug": "023-cumpleanos-bias",
+    "publish_id": "p_inbox_url~v2.7714829346443233288",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
