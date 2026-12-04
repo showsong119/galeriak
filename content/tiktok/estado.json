@@ -91,15 +91,19 @@
     {
       "dia": "2026-12-02",
       "slug": "023-cumpleanos-bias"
+    },
+    {
+      "dia": "2026-12-03",
+      "slug": "024-primera-nieve"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-02T21:59:09.187Z",
+  "at": "2026-12-04T01:26:18.419Z",
   "ultimo": {
-    "dia": "2026-12-02",
-    "slug": "023-cumpleanos-bias",
-    "publish_id": "p_inbox_url~v2.7714829346443233288",
+    "dia": "2026-12-03",
+    "slug": "024-primera-nieve",
+    "publish_id": "p_inbox_url~v2.7715253793008715782",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
