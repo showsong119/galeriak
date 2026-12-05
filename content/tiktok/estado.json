@@ -95,15 +95,19 @@
     {
       "dia": "2026-12-03",
       "slug": "024-primera-nieve"
+    },
+    {
+      "dia": "2026-12-05",
+      "slug": "025-gracias-perdon"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-04T01:26:18.419Z",
+  "at": "2026-12-05T08:21:26.505Z",
   "ultimo": {
-    "dia": "2026-12-03",
-    "slug": "024-primera-nieve",
-    "publish_id": "p_inbox_url~v2.7715253793008715782",
+    "dia": "2026-12-05",
+    "slug": "025-gracias-perdon",
+    "publish_id": "p_inbox_url~v2.7715731710402414600",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
