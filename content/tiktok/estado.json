@@ -99,15 +99,19 @@
     {
       "dia": "2026-12-05",
       "slug": "025-gracias-perdon"
+    },
+    {
+      "dia": "2026-12-06",
+      "slug": "026-pedir-a-domicilio"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-05T08:21:26.505Z",
+  "at": "2026-12-06T08:05:43.031Z",
   "ultimo": {
-    "dia": "2026-12-05",
-    "slug": "025-gracias-perdon",
-    "publish_id": "p_inbox_url~v2.7715731710402414600",
+    "dia": "2026-12-06",
+    "slug": "026-pedir-a-domicilio",
+    "publish_id": "p_inbox_url~v2.7716099007142971412",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
