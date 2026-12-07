@@ -103,15 +103,19 @@
     {
       "dia": "2026-12-06",
       "slug": "026-pedir-a-domicilio"
+    },
+    {
+      "dia": "2026-12-07",
+      "slug": "027-kdrama-escolar"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-06T08:05:43.031Z",
+  "at": "2026-12-07T08:52:39.866Z",
   "ultimo": {
-    "dia": "2026-12-06",
-    "slug": "026-pedir-a-domicilio",
-    "publish_id": "p_inbox_url~v2.7716099007142971412",
+    "dia": "2026-12-07",
+    "slug": "027-kdrama-escolar",
+    "publish_id": "p_inbox_url~v2.7716482163902007316",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }

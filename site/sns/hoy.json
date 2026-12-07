@@ -1,18 +1,18 @@
 {
-  "dia": "2026-12-06",
-  "slug": "026-pedir-a-domicilio",
-  "titulo": "Coreano del día #26: 배달 y 짜장면 — pedir comida a domicilio en Corea",
-  "texto": "📚 Coreano del día #26: 배달 y 짜장면 — pedir comida a domicilio en Corea\n\n배달시킬까? (baedal sikilkka?) = ¿Pedimos a domicilio?\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
-  "img": "/img/sns/026-pedir-a-domicilio/01.jpg",
+  "dia": "2026-12-07",
+  "slug": "027-kdrama-escolar",
+  "titulo": "Coreano del día #27: 선배, 후배 y 반장 — el coreano de los K-Dramas escolares",
+  "texto": "📚 Coreano del día #27: 선배, 후배 y 반장 — el coreano de los K-Dramas escolares\n\n🐯 Bomi: 선배, 안녕하세요! (seonbae, annyeonghaseyo!) — ¡Hola, seonbae!\n🐰 Dali: 매점 가자! (maejeom gaja!) — ¡Vamos a la tiendita!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
+  "img": "/img/sns/027-kdrama-escolar/01.jpg",
   "fotos": [
-    "/img/sns/026-pedir-a-domicilio/01.jpg",
-    "/img/sns/026-pedir-a-domicilio/02.jpg",
-    "/img/sns/026-pedir-a-domicilio/03.jpg",
-    "/img/sns/026-pedir-a-domicilio/04.jpg",
-    "/img/sns/026-pedir-a-domicilio/05.jpg",
-    "/img/sns/026-pedir-a-domicilio/06.jpg",
-    "/img/sns/026-pedir-a-domicilio/07.jpg",
-    "/img/sns/026-pedir-a-domicilio/08.jpg"
+    "/img/sns/027-kdrama-escolar/01.jpg",
+    "/img/sns/027-kdrama-escolar/02.jpg",
+    "/img/sns/027-kdrama-escolar/03.jpg",
+    "/img/sns/027-kdrama-escolar/04.jpg",
+    "/img/sns/027-kdrama-escolar/05.jpg",
+    "/img/sns/027-kdrama-escolar/06.jpg",
+    "/img/sns/027-kdrama-escolar/07.jpg",
+    "/img/sns/027-kdrama-escolar/08.jpg"
   ],
   "enviados": [
     {
@@ -118,6 +118,10 @@
     {
       "dia": "2026-12-06",
       "slug": "026-pedir-a-domicilio"
+    },
+    {
+      "dia": "2026-12-07",
+      "slug": "027-kdrama-escolar"
     }
   ]
 }
