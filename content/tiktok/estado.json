@@ -107,15 +107,19 @@
     {
       "dia": "2026-12-07",
       "slug": "027-kdrama-escolar"
+    },
+    {
+      "dia": "2026-12-08",
+      "slug": "028-que-hora-es"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-07T08:52:39.866Z",
+  "at": "2026-12-08T11:13:26.928Z",
   "ultimo": {
-    "dia": "2026-12-07",
-    "slug": "027-kdrama-escolar",
-    "publish_id": "p_inbox_url~v2.7716482163902007316",
+    "dia": "2026-12-08",
+    "slug": "028-que-hora-es",
+    "publish_id": "p_inbox_url~v2.7716889293691815954",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
