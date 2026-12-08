@@ -68,8 +68,8 @@
 | 10 | manchas-skincare-coreano | skincare coreano para manchas | K-Beauty | ✅ 2026-11-24 |
 | 11 | comida-coreana-mexico | comida coreana para principiantes (qué pedir) | Corea | ✅ 2026-12-01 |
 | 12 | beca-gks-mexico | beca GKS México requisitos (solo con fuentes oficiales) | Coreano | ✅ 2026-12-01 |
-| 13 | centella-asiatica | centella asiática para qué sirve en la cara | K-Beauty | ⏳ |
-| 14 | mascarillas-coreanas | mascarillas coreanas de tela: cómo usarlas y cada cuánto | K-Beauty | ⏳ |
+| 13 | centella-asiatica | centella asiática para qué sirve en la cara | K-Beauty | ✅ 2026-12-08 |
+| 14 | mascarillas-coreanas | mascarillas coreanas de tela: cómo usarlas y cada cuánto | K-Beauty | ✅ 2026-12-08 |
 | 15 | viajar-corea-mexico | requisitos para viajar a Corea del Sur desde México (K-ETA, solo fuentes oficiales: Embajada de México en Corea / Embajada de Corea en México) | Corea | ⏳ |
 | 16 | ceramidas-skincare | ceramidas para qué sirven en la piel | K-Beauty | ⏳ |
 | 17 | barrio-coreano-cdmx | barrio coreano CDMX / Pequeño Seúl Zona Rosa (sin inventar tiendas ni precios) | Corea | ⏳ |
