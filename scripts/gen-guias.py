@@ -77,7 +77,10 @@ FOOT = """<footer>GaleríaK es una comunidad de fans no oficial. No está afilia
 """
 
 IMG = ROOT / 'site/img'
-def img_of(slug): return f'/img/guias/{slug}.svg' if (IMG / 'guias' / f'{slug}.svg').exists() else ''
+def img_of(slug):  # foto (.webp) primero; si no hay, la ilustración .svg
+    for ext in ('webp', 'svg'):
+        if (IMG / 'guias' / f'{slug}.{ext}').exists(): return f'/img/guias/{slug}.{ext}'
+    return ''
 def og_of(slug): return f'/img/og/{slug}.jpg' if (IMG / 'og' / f'{slug}.jpg').exists() else '/icons/icon-512.png'
 def card(g):
     im = img_of(g['slug'])
