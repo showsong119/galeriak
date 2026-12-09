@@ -111,15 +111,19 @@
     {
       "dia": "2026-12-08",
       "slug": "028-que-hora-es"
+    },
+    {
+      "dia": "2026-12-09",
+      "slug": "029-comeback-vocabulario"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-08T11:13:26.928Z",
+  "at": "2026-12-09T11:55:43.317Z",
   "ultimo": {
-    "dia": "2026-12-08",
-    "slug": "028-que-hora-es",
-    "publish_id": "p_inbox_url~v2.7716889293691815954",
+    "dia": "2026-12-09",
+    "slug": "029-comeback-vocabulario",
+    "publish_id": "p_inbox_url~v2.7717271184652486657",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
