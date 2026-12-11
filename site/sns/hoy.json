@@ -1,23 +1,20 @@
 {
-  "dia": "2026-12-10",
-  "slug": "030-fin-de-ano",
-  "titulo": "Coreano del día #30: 연말 y 송년회 — cómo despiden el año en Corea",
-  "texto": "📚 Coreano del día #30: 연말 y 송년회 — cómo despiden el año en Corea\n\n🐯 Bomi: 올해도 수고했어! (olhaedo sugohaesseo!) — ¡Buen trabajo este año!\n🐰 Dali: 새해 복 많이 받아! (saehae bok mani bada!) — ¡Feliz año nuevo!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
-  "img": "/img/sns/030-fin-de-ano/01.jpg",
+  "dia": "2026-12-11",
+  "slug": "031-cumplidos",
+  "titulo": "Coreano del día #31: 예뻐요, 멋있어요 y 잘했어요 — cómo hacer cumplidos",
+  "texto": "📚 Coreano del día #31: 예뻐요, 멋있어요 y 잘했어요 — cómo hacer cumplidos\n\n정말 멋있어요! (jeongmal meosisseoyo!) = ¡Te ves increíble!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
+  "img": "/img/sns/031-cumplidos/01.jpg",
   "fotos": [
-    "/img/sns/030-fin-de-ano/01.jpg",
-    "/img/sns/030-fin-de-ano/02.jpg",
-    "/img/sns/030-fin-de-ano/03.jpg",
-    "/img/sns/030-fin-de-ano/04.jpg",
-    "/img/sns/030-fin-de-ano/05.jpg",
-    "/img/sns/030-fin-de-ano/06.jpg",
-    "/img/sns/030-fin-de-ano/07.jpg"
+    "/img/sns/031-cumplidos/01.jpg",
+    "/img/sns/031-cumplidos/02.jpg",
+    "/img/sns/031-cumplidos/03.jpg",
+    "/img/sns/031-cumplidos/04.jpg",
+    "/img/sns/031-cumplidos/05.jpg",
+    "/img/sns/031-cumplidos/06.jpg",
+    "/img/sns/031-cumplidos/07.jpg",
+    "/img/sns/031-cumplidos/08.jpg"
   ],
   "enviados": [
-    {
-      "dia": "2026-11-11",
-      "slug": "003-hangul-grupos"
-    },
     {
       "dia": "2026-11-11",
       "slug": "003-hangul-grupos"
@@ -133,6 +130,10 @@
     {
       "dia": "2026-12-10",
       "slug": "030-fin-de-ano"
+    },
+    {
+      "dia": "2026-12-11",
+      "slug": "031-cumplidos"
     }
   ]
 }
