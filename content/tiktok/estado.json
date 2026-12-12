@@ -123,15 +123,19 @@
     {
       "dia": "2026-12-11",
       "slug": "031-cumplidos"
+    },
+    {
+      "dia": "2026-12-12",
+      "slug": "032-describir-sabores"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-11T15:42:52.523Z",
+  "at": "2026-12-12T15:04:13.894Z",
   "ultimo": {
-    "dia": "2026-12-11",
-    "slug": "031-cumplidos",
-    "publish_id": "p_inbox_url~v2.7718072076103518215",
+    "dia": "2026-12-12",
+    "slug": "032-describir-sabores",
+    "publish_id": "p_inbox_url~v2.7718433052011153416",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
