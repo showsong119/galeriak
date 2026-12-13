@@ -1,24 +1,20 @@
 {
-  "dia": "2026-12-12",
-  "slug": "032-describir-sabores",
-  "titulo": "Coreano del día #32: 맛있어요, 매워요 y 달아요 — cómo describir sabores",
-  "texto": "📚 Coreano del día #32: 맛있어요, 매워요 y 달아요 — cómo describir sabores\n\n너무 맛있어요! (neomu masisseoyo!) = ¡Está riquísimo!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
-  "img": "/img/sns/032-describir-sabores/01.jpg",
+  "dia": "2026-12-13",
+  "slug": "033-kdrama-medicos",
+  "titulo": "Coreano del día #33: 병원, 의사 y 환자 — el coreano de los K-Dramas médicos",
+  "texto": "📚 Coreano del día #33: 병원, 의사 y 환자 — el coreano de los K-Dramas médicos\n\n🐯 Bomi: 어디가 아파요? (eodiga apayo?) — ¿Qué te duele?\n🐰 Dali: 배가 아파요 (baega apayo) — Me duele la panza\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
+  "img": "/img/sns/033-kdrama-medicos/01.jpg",
   "fotos": [
-    "/img/sns/032-describir-sabores/01.jpg",
-    "/img/sns/032-describir-sabores/02.jpg",
-    "/img/sns/032-describir-sabores/03.jpg",
-    "/img/sns/032-describir-sabores/04.jpg",
-    "/img/sns/032-describir-sabores/05.jpg",
-    "/img/sns/032-describir-sabores/06.jpg",
-    "/img/sns/032-describir-sabores/07.jpg",
-    "/img/sns/032-describir-sabores/08.jpg"
+    "/img/sns/033-kdrama-medicos/01.jpg",
+    "/img/sns/033-kdrama-medicos/02.jpg",
+    "/img/sns/033-kdrama-medicos/03.jpg",
+    "/img/sns/033-kdrama-medicos/04.jpg",
+    "/img/sns/033-kdrama-medicos/05.jpg",
+    "/img/sns/033-kdrama-medicos/06.jpg",
+    "/img/sns/033-kdrama-medicos/07.jpg",
+    "/img/sns/033-kdrama-medicos/08.jpg"
   ],
   "enviados": [
-    {
-      "dia": "2026-11-12",
-      "slug": "004-vocabulario-concierto"
-    },
     {
       "dia": "2026-11-13",
       "slug": "005-comida-kdrama"
@@ -134,6 +130,10 @@
     {
       "dia": "2026-12-12",
       "slug": "032-describir-sabores"
+    },
+    {
+      "dia": "2026-12-13",
+      "slug": "033-kdrama-medicos"
     }
   ]
 }

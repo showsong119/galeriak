@@ -127,15 +127,19 @@
     {
       "dia": "2026-12-12",
       "slug": "032-describir-sabores"
+    },
+    {
+      "dia": "2026-12-13",
+      "slug": "033-kdrama-medicos"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-12T15:04:13.894Z",
+  "at": "2026-12-13T13:49:08.413Z",
   "ultimo": {
-    "dia": "2026-12-12",
-    "slug": "032-describir-sabores",
-    "publish_id": "p_inbox_url~v2.7718433052011153416",
+    "dia": "2026-12-13",
+    "slug": "033-kdrama-medicos",
+    "publish_id": "p_inbox_url~v2.7718784918901508102",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
