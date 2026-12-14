@@ -131,15 +131,19 @@
     {
       "dia": "2026-12-13",
       "slug": "033-kdrama-medicos"
+    },
+    {
+      "dia": "2026-12-14",
+      "slug": "034-quiero-hacer"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-13T13:49:08.413Z",
+  "at": "2026-12-14T14:50:42.943Z",
   "ultimo": {
-    "dia": "2026-12-13",
-    "slug": "033-kdrama-medicos",
-    "publish_id": "p_inbox_url~v2.7718784918901508102",
+    "dia": "2026-12-14",
+    "slug": "034-quiero-hacer",
+    "publish_id": "p_inbox_url~v2.7719171997565257748",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
