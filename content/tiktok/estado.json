@@ -135,15 +135,19 @@
     {
       "dia": "2026-12-14",
       "slug": "034-quiero-hacer"
+    },
+    {
+      "dia": "2026-12-15",
+      "slug": "035-baile-kpop"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-14T14:50:42.943Z",
+  "at": "2026-12-15T19:49:31.683Z",
   "ultimo": {
-    "dia": "2026-12-14",
-    "slug": "034-quiero-hacer",
-    "publish_id": "p_inbox_url~v2.7719171997565257748",
+    "dia": "2026-12-15",
+    "slug": "035-baile-kpop",
+    "publish_id": "p_inbox_url~v2.7719619997529999380",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
