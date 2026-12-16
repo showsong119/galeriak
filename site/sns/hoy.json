@@ -1,24 +1,20 @@
 {
-  "dia": "2026-12-15",
-  "slug": "035-baile-kpop",
-  "titulo": "Coreano del día #35: 안무, 칼군무 y 커버 댄스 — el coreano del baile K-Pop",
-  "texto": "📚 Coreano del día #35: 안무, 칼군무 y 커버 댄스 — el coreano del baile K-Pop\n\n춤 잘 춰요! (chum jal chwoyo!) = ¡Bailas muy bien!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
-  "img": "/img/sns/035-baile-kpop/01.jpg",
+  "dia": "2026-12-16",
+  "slug": "036-jjimjilbang",
+  "titulo": "Coreano del día #36: 찜질방 — el coreano del spa coreano",
+  "texto": "📚 Coreano del día #36: 찜질방 — el coreano del spa coreano\n\n🐯 Bomi: 찜질방 갈래? (jjimjilbang gallae?) — ¿Vamos al jjimjilbang?\n🐰 Dali: 좋아! 식혜 마시자 (joa! sikhye masija) — ¡Sí! Tomemos sikhye\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
+  "img": "/img/sns/036-jjimjilbang/01.jpg",
   "fotos": [
-    "/img/sns/035-baile-kpop/01.jpg",
-    "/img/sns/035-baile-kpop/02.jpg",
-    "/img/sns/035-baile-kpop/03.jpg",
-    "/img/sns/035-baile-kpop/04.jpg",
-    "/img/sns/035-baile-kpop/05.jpg",
-    "/img/sns/035-baile-kpop/06.jpg",
-    "/img/sns/035-baile-kpop/07.jpg",
-    "/img/sns/035-baile-kpop/08.jpg"
+    "/img/sns/036-jjimjilbang/01.jpg",
+    "/img/sns/036-jjimjilbang/02.jpg",
+    "/img/sns/036-jjimjilbang/03.jpg",
+    "/img/sns/036-jjimjilbang/04.jpg",
+    "/img/sns/036-jjimjilbang/05.jpg",
+    "/img/sns/036-jjimjilbang/06.jpg",
+    "/img/sns/036-jjimjilbang/07.jpg",
+    "/img/sns/036-jjimjilbang/08.jpg"
   ],
   "enviados": [
-    {
-      "dia": "2026-11-15",
-      "slug": "007-konglish"
-    },
     {
       "dia": "2026-11-16",
       "slug": "008-saludos-despedidas"
@@ -134,6 +130,10 @@
     {
       "dia": "2026-12-15",
       "slug": "035-baile-kpop"
+    },
+    {
+      "dia": "2026-12-16",
+      "slug": "036-jjimjilbang"
     }
   ]
 }

@@ -139,15 +139,19 @@
     {
       "dia": "2026-12-15",
       "slug": "035-baile-kpop"
+    },
+    {
+      "dia": "2026-12-16",
+      "slug": "036-jjimjilbang"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-15T19:49:31.683Z",
+  "at": "2026-12-16T11:54:51.305Z",
   "ultimo": {
-    "dia": "2026-12-15",
-    "slug": "035-baile-kpop",
-    "publish_id": "p_inbox_url~v2.7719619997529999380",
+    "dia": "2026-12-16",
+    "slug": "036-jjimjilbang",
+    "publish_id": "p_inbox_url~v2.7719868667974010901",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
