@@ -1,0 +1,22 @@
+{
+  "tema": "kdrama",
+  "title": "Coreano del día #45: 형사, 범인 y 증거 — el coreano de los K-Dramas policiacos",
+  "body": "Un misterio, una pista y un giro que no viste venir: los K-Dramas policiacos te dejan pegado a la pantalla. Con estas palabras vas a seguir el caso junto con los protagonistas.\n\nLos personajes:\n\n• 형사 (hyeongsa) — detective de policía\n• 검사 (geomsa) — fiscal\n• 변호사 (byeonhosa) — abogado, abogada\n• 판사 (pansa) — juez, jueza\n\nEl caso:\n\n• 사건 (sageon) — caso\n• 범인 (beomin) — culpable\n• 증거 (jeunggeo) — prueba, evidencia\n• 목격자 (mokgyeokja) — testigo\n\n💡 ¿Notaste que muchas profesiones terminan en 사 (sa)? También 의사 (uisa), «médico», y 요리사 (yorisa), «cocinero».\n\nFrases típicas del género:\n\n• 범인이 누구예요? (beomini nuguyeyo?) — ¿quién es el culpable?\n• 증거 있어요? (jeunggeo isseoyo?) — ¿hay pruebas?\n• 거짓말하지 마세요 (geojinmalhaji maseyo) — no mienta\n• 잡았다! (jabatda!) — ¡te atrapé!\n\n💡 Ojo con 검사 (geomsa): en un juicio es «fiscal», pero en un hospital es «análisis» o «estudio médico». El contexto te da la pista.\n\n💡 Otra palabra muy de drama es 억울해요 (eogulhaeyo). La dices cuando te culpan de algo que no hiciste o te tratan de forma injusta. En español necesitamos una frase completa: «¡es injusto, yo no fui!».\n\n✏️ Mini reto: El detective encuentra una huella en una taza. ¿Cómo se le llama a eso? A) 증거 (jeunggeo) B) 목격자 (mokgyeokja)\n\nRespuesta: A) 증거, «prueba». La B es «testigo», una persona que vio lo que pasó.\n\nAlguien se comió el último pastel de arroz de Bomi… ¿quién es el 범인? Deja tu teoría en los comentarios 🔍👇",
+  "ilus": {
+    "motivo": "kdrama",
+    "dialogo": [
+      {
+        "quien": "bomi",
+        "ko": "범인이 누구야?",
+        "rom": "beomini nuguya?",
+        "es": "¿Quién es el culpable?"
+      },
+      {
+        "quien": "dali",
+        "ko": "나 아니야!",
+        "rom": "na aniya!",
+        "es": "¡Yo no fui!"
+      }
+    ]
+  }
+}
