@@ -143,15 +143,19 @@
     {
       "dia": "2026-12-16",
       "slug": "036-jjimjilbang"
+    },
+    {
+      "dia": "2026-12-17",
+      "slug": "037-frases-supervivencia"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-16T11:54:51.305Z",
+  "at": "2026-12-17T06:31:23.200Z",
   "ultimo": {
-    "dia": "2026-12-16",
-    "slug": "036-jjimjilbang",
-    "publish_id": "p_inbox_url~v2.7719868667974010901",
+    "dia": "2026-12-17",
+    "slug": "037-frases-supervivencia",
+    "publish_id": "p_inbox_url~v2.7720156611213461512",
     "tiktok_status": "SEND_TO_USER_INBOX"
   }
 }
