@@ -149,13 +149,14 @@
       "slug": "037-frases-supervivencia"
     }
   ],
-  "status": "enviado",
+  "status": "sin-envio",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-17T06:31:23.200Z",
+  "at": "2026-12-18T05:51:26.083Z",
   "ultimo": {
     "dia": "2026-12-17",
     "slug": "037-frases-supervivencia",
     "publish_id": "p_inbox_url~v2.7720156611213461512",
     "tiktok_status": "SEND_TO_USER_INBOX"
-  }
+  },
+  "motivo": "ya-enviado-hoy"
 }
