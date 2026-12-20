@@ -147,15 +147,19 @@
     {
       "dia": "2026-12-17",
       "slug": "037-frases-supervivencia"
+    },
+    {
+      "dia": "2026-12-19",
+      "slug": "040-pasado"
     }
   ],
-  "status": "error",
+  "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-19T05:41:21.930Z",
+  "at": "2026-12-20T05:35:19.569Z",
   "ultimo": {
-    "dia": "2026-12-17",
-    "slug": "037-frases-supervivencia",
-    "publish_id": "p_inbox_url~v2.7720156611213461512",
+    "dia": "2026-12-19",
+    "slug": "040-pasado",
+    "publish_id": "p_inbox_url~v2.7721254816483362836",
     "tiktok_status": "SEND_TO_USER_INBOX"
   },
   "motivo": "ya-enviado-hoy",

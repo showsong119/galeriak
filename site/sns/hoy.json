@@ -1,24 +1,21 @@
 {
-  "dia": "2026-12-17",
-  "slug": "037-frases-supervivencia",
-  "titulo": "Coreano del día #37: 화장실 어디예요? — frases para sobrevivir en Corea",
-  "texto": "📚 Coreano del día #37: 화장실 어디예요? — frases para sobrevivir en Corea\n\n화장실 어디예요? (hwajangsil eodiyeyo?) = ¿Dónde está el baño?\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
-  "img": "/img/sns/037-frases-supervivencia/01.jpg",
+  "dia": "2026-12-19",
+  "slug": "040-pasado",
+  "titulo": "Coreano del día #40: 갔어요, 먹었어요 y 했어요 — el pasado en coreano",
+  "texto": "📚 Coreano del día #40: 갔어요, 먹었어요 y 했어요 — el pasado en coreano\n\n어제 뭐 했어요? (eoje mwo haesseoyo?) = ¿Qué hiciste ayer?\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
+  "img": "/img/sns/040-pasado/01.jpg",
   "fotos": [
-    "/img/sns/037-frases-supervivencia/01.jpg",
-    "/img/sns/037-frases-supervivencia/02.jpg",
-    "/img/sns/037-frases-supervivencia/03.jpg",
-    "/img/sns/037-frases-supervivencia/04.jpg",
-    "/img/sns/037-frases-supervivencia/05.jpg",
-    "/img/sns/037-frases-supervivencia/06.jpg",
-    "/img/sns/037-frases-supervivencia/07.jpg",
-    "/img/sns/037-frases-supervivencia/08.jpg"
+    "/img/sns/040-pasado/01.jpg",
+    "/img/sns/040-pasado/02.jpg",
+    "/img/sns/040-pasado/03.jpg",
+    "/img/sns/040-pasado/04.jpg",
+    "/img/sns/040-pasado/05.jpg",
+    "/img/sns/040-pasado/06.jpg",
+    "/img/sns/040-pasado/07.jpg",
+    "/img/sns/040-pasado/08.jpg",
+    "/img/sns/040-pasado/09.jpg"
   ],
   "enviados": [
-    {
-      "dia": "2026-11-17",
-      "slug": "009-kdrama-oficina"
-    },
     {
       "dia": "2026-11-18",
       "slug": "examen"
@@ -134,6 +131,10 @@
     {
       "dia": "2026-12-17",
       "slug": "037-frases-supervivencia"
+    },
+    {
+      "dia": "2026-12-19",
+      "slug": "040-pasado"
     }
   ]
 }
