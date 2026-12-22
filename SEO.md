@@ -74,8 +74,8 @@
 | 16 | ceramidas-skincare | ceramidas para qué sirven en la piel | K-Beauty | ✅ 2026-12-15 |
 | 17 | barrio-coreano-cdmx | barrio coreano CDMX / Pequeño Seúl Zona Rosa (sin inventar tiendas ni precios) | Corea | ✅ 2026-12-18 |
 | 18 | kimchi-casero | cómo hacer kimchi casero (ingredientes que se consiguen en México) | Corea | ✅ 2026-12-18 |
-| 19 | mucina-caracol | mucina (baba) de caracol para qué sirve en la cara | K-Beauty | ⏳ |
-| 20 | nombre-en-coreano | cómo escribir mi nombre en coreano (hangul) | Coreano | ⏳ |
+| 19 | mucina-caracol | mucina (baba) de caracol para qué sirve en la cara | K-Beauty | ✅ 2026-12-22 |
+| 20 | nombre-en-coreano | cómo escribir mi nombre en coreano (hangul) | Coreano | ✅ 2026-12-22 |
 | 21 | bibimbap-receta | cómo hacer bibimbap casero (ingredientes que se consiguen en México) | Corea | ⏳ |
 | 22 | retinol-coreano | retinol coreano para principiantes (retinol o retinal, cómo empezar) | K-Beauty | ⏳ |
 | 23 | edad-coreana | edad coreana: cómo se calcula / cuántos años tengo en Corea | Coreano | ⏳ |
