@@ -161,9 +161,9 @@
       "slug": "042-navidad-corea"
     }
   ],
-  "status": "enviado",
+  "status": "error",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-22T06:59:41.700Z",
+  "at": "2026-12-23T06:28:53.860Z",
   "ultimo": {
     "dia": "2026-12-22",
     "slug": "042-navidad-corea",
