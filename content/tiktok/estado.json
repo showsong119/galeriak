@@ -163,15 +163,19 @@
     {
       "dia": "2026-12-24",
       "slug": "044-tienda-conveniencia"
+    },
+    {
+      "dia": "2026-12-25",
+      "slug": "045-kdrama-detectives"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-24T06:39:23.317Z",
+  "at": "2026-12-25T06:54:21.242Z",
   "ultimo": {
-    "dia": "2026-12-24",
-    "slug": "044-tienda-conveniencia",
-    "publish_id": "p_inbox_url~v2.7722756133814962228",
+    "dia": "2026-12-25",
+    "slug": "045-kdrama-detectives",
+    "publish_id": "p_inbox_url~v2.7723130890267838471",
     "tiktok_status": "SEND_TO_USER_INBOX"
   },
   "motivo": "ya-enviado-hoy",
