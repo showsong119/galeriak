@@ -76,12 +76,16 @@
 | 18 | kimchi-casero | cómo hacer kimchi casero (ingredientes que se consiguen en México) | Corea | ✅ 2026-12-18 |
 | 19 | mucina-caracol | mucina (baba) de caracol para qué sirve en la cara | K-Beauty | ✅ 2026-12-22 |
 | 20 | nombre-en-coreano | cómo escribir mi nombre en coreano (hangul) | Coreano | ✅ 2026-12-22 |
-| 21 | bibimbap-receta | cómo hacer bibimbap casero (ingredientes que se consiguen en México) | Corea | ⏳ |
-| 22 | retinol-coreano | retinol coreano para principiantes (retinol o retinal, cómo empezar) | K-Beauty | ⏳ |
+| 21 | bibimbap-receta | cómo hacer bibimbap casero (ingredientes que se consiguen en México) | Corea | ✅ 2026-12-25 |
+| 22 | retinol-coreano | retinol coreano para principiantes (retinol o retinal, cómo empezar) | K-Beauty | ✅ 2026-12-25 |
 | 23 | edad-coreana | edad coreana: cómo se calcula / cuántos años tengo en Corea | Coreano | ⏳ |
 | 24 | tteokbokki-receta | cómo hacer tteokbokki casero (ingredientes que se consiguen en México) | Corea | ⏳ |
+| 25 | seollal-ano-nuevo-coreano | Seollal: año nuevo coreano qué es y cómo se celebra (fecha sólo con fuente oficial, p. ej. VisitKorea) | Corea | ⏳ |
+| 26 | tonico-coreano | tónico coreano para qué sirve y cómo usarlo | K-Beauty | ⏳ |
+| 27 | acido-hialuronico-coreano | ácido hialurónico coreano para qué sirve en la cara | K-Beauty | ⏳ |
 <!-- 2026-11-24 추가 근거: 13 = El Universal·Excélsior(mx)가 '센텔라란 무엇·어디에 좋은가' 기사를 따로 냄 / 14 = Grazia México·UnoTV가 '마스크팩 사용법' 기사를 냄 / 15 = 멕시코 외교부(embamex.sre.gob.mx/corea)에 K-ETA 안내 공지가 있을 만큼 문의가 많음 -->
 <!-- 2026-12-01 추가 근거: 16 = L'Oréal Paris México(loreal-paris.com.mx)가 '¿Qué son las ceramidas?' 페이지를 따로 운영 / 17 = Excélsior·Chilango(mx)가 '¿Dónde está el barrio coreano en CDMX?'·코리안 슈퍼 기사를 반복 게재 / 18 = Cookpad México·Vitamix México에 kimchi 레시피 페이지가 있고 스페인어 '¿cómo hacer kimchi?' 기사가 많음 -->
 <!-- 2026-12-15 추가 근거: 19 = National Geographic Latinoamérica·Chic Magazine(mx)·UnoTV가 '달팽이 점액 효능' 기사를 냄 / 20 = 스페인어 '¿Cómo escribir mi nombre en coreano?' 글(skdesu)과 italki 스페인어 질문이 여러 건 반복됨 / 21 = Excélsior(mx) 레시피·Vitamix México·Cookidoo México에 bibimbap 페이지가 있음 -->
 <!-- 2026-12-18 추가 근거: 22 = La Crónica(mx, 2026-08)·El Universal(mx)이 '레티놀/레티날 무엇·어떻게 시작' 기사를 냄 / 23 = La Razón(mx)·Excélsior(mx)가 '한국에서는 몇 살?' 기사를 냄 / 24 = Excélsior(mx) 레시피·Cookidoo México에 tteokbokki 페이지가 있음 -->
+<!-- 2026-12-25 추가 근거: 25 = Diario de Yucatán(yucatan.com.mx)이 '¿Qué es Seollal? 한국 설날 언제·어떻게' 기사를 냄 / 26 = Mercado Libre México 'tónico' 목록에 한국 토너가 다수, El Español(2026-08)이 '토너는 생략해도 되나' 기사 / 27 = La Opinión·ISDIN 블로그에 '¿Qué es el ácido hialurónico y para qué sirve?' 스페인어 글이 반복됨 -->
 백로그가 3편 이하로 남으면 예약 작업이 SEO.md 1장 규칙에 맞는 새 주제를 아래에 추가한다(검색 수요 근거를 한 줄로).

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Sérum de retinol de noche con crema">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe3ec"/><stop offset="1" stop-color="#ffd0bf"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".12"/></filter></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1080" cy="90" r="160" fill="#fff6f9" opacity=".55"/><circle cx="120" cy="560" r="200" fill="#fff6f9" opacity=".5"/>
+<circle cx="980" cy="520" r="60" fill="#ff7a59" opacity=".12"/><circle cx="210" cy="120" r="40" fill="#e5317d" opacity=".12"/>
+<g transform="translate(-190 0)"><g transform="translate(1000 210)"><circle r="62" fill="#ffd66b"/><circle cx="26" cy="-18" r="58" fill="#fff4f8"/></g><g transform="translate(760 410) scale(1.1)" filter="url(#sh)">
+<rect x="-24" y="-190" width="48" height="60" rx="10" fill="#b8641e"/><rect x="-14" y="-230" width="28" height="44" rx="12" fill="#b8641e" opacity=".85"/>
+<rect x="-70" y="-135" width="140" height="250" rx="34" fill="#f2a65a"/><rect x="-50" y="-30" width="100" height="110" rx="14" fill="#fff"/><text x="0" y="40" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',Inter,Arial,sans-serif" font-size="26" font-weight="800" fill="#f2a65a">레티놀</text>
+<rect x="-52" y="-118" width="18" height="90" rx="9" fill="#fff" opacity=".35"/></g><path transform="translate(600 300) scale(1.2)" d="M0-60C22-28 40-6 40 16a40 40 0 0 1-80 0c0-22 18-44 40-76z" fill="#ffcf8a" opacity="0.95"/><g transform="translate(950 450) scale(0.9)" filter="url(#sh)">
+<rect x="-95" y="-70" width="190" height="40" rx="14" fill="#e0895a"/><rect x="-85" y="-34" width="170" height="104" rx="28" fill="#ffe3cc"/>
+<rect x="-55" y="-8" width="110" height="52" rx="10" fill="#fff"/><text x="0" y="28" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',Inter,Arial,sans-serif" font-size="26" font-weight="800" fill="#e0895a">장벽</text></g><path transform="translate(560 180) scale(1.3)" d="M0-20C2-6 6-2 20 0 6 2 2 6 0 20-2 6-6 2-20 0-6-2-2-6 0-20z" fill="#ff7a59" opacity="1"/><path transform="translate(1090 480) scale(1.1)" d="M0-20C2-6 6-2 20 0 6 2 2 6 0 20-2 6-6 2-20 0-6-2-2-6 0-20z" fill="#e5317d" opacity="1"/></g>
+<text x="1168" y="606" text-anchor="end" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',Inter,Arial,sans-serif" font-size="22" font-weight="800" fill="#e5317d" opacity=".55">Galería<tspan fill="#ff7a59">K</tspan></text>
+</svg>
