@@ -167,15 +167,19 @@
     {
       "dia": "2026-12-25",
       "slug": "045-kdrama-detectives"
+    },
+    {
+      "dia": "2026-12-26",
+      "slug": "046-futuro"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-25T06:54:21.242Z",
+  "at": "2026-12-26T06:34:21.645Z",
   "ultimo": {
-    "dia": "2026-12-25",
-    "slug": "045-kdrama-detectives",
-    "publish_id": "p_inbox_url~v2.7723130890267838471",
+    "dia": "2026-12-26",
+    "slug": "046-futuro",
+    "publish_id": "p_inbox_url~v2.7723496896190302214",
     "tiktok_status": "SEND_TO_USER_INBOX"
   },
   "motivo": "ya-enviado-hoy",
