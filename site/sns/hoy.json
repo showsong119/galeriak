@@ -1,25 +1,21 @@
 {
-  "dia": "2026-12-26",
-  "slug": "046-futuro",
-  "titulo": "Coreano del día #46: 갈 거예요, 먹을 거예요 y 할 거예요 — el futuro en coreano",
-  "texto": "📚 Coreano del día #46: 갈 거예요, 먹을 거예요 y 할 거예요 — el futuro en coreano\n\n갈 거예요! (gal geoyeyo!) = ¡Voy a ir!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
-  "img": "/img/sns/046-futuro/01.jpg",
+  "dia": "2026-12-27",
+  "slug": "047-premios-kpop",
+  "titulo": "Coreano del día #47: 시상식, 대상 y 신인상 — el coreano de los premios K-Pop",
+  "texto": "📚 Coreano del día #47: 시상식, 대상 y 신인상 — el coreano de los premios K-Pop\n\n대상 축하해요! (daesang chukahaeyo!) = ¡Felicidades por el gran premio!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
+  "img": "/img/sns/047-premios-kpop/01.jpg",
   "fotos": [
-    "/img/sns/046-futuro/01.jpg",
-    "/img/sns/046-futuro/02.jpg",
-    "/img/sns/046-futuro/03.jpg",
-    "/img/sns/046-futuro/04.jpg",
-    "/img/sns/046-futuro/05.jpg",
-    "/img/sns/046-futuro/06.jpg",
-    "/img/sns/046-futuro/07.jpg",
-    "/img/sns/046-futuro/08.jpg",
-    "/img/sns/046-futuro/09.jpg"
+    "/img/sns/047-premios-kpop/01.jpg",
+    "/img/sns/047-premios-kpop/02.jpg",
+    "/img/sns/047-premios-kpop/03.jpg",
+    "/img/sns/047-premios-kpop/04.jpg",
+    "/img/sns/047-premios-kpop/05.jpg",
+    "/img/sns/047-premios-kpop/06.jpg",
+    "/img/sns/047-premios-kpop/07.jpg",
+    "/img/sns/047-premios-kpop/08.jpg",
+    "/img/sns/047-premios-kpop/09.jpg"
   ],
   "enviados": [
-    {
-      "dia": "2026-11-23",
-      "slug": "014-antojitos-invierno"
-    },
     {
       "dia": "2026-11-24",
       "slug": "015-sageuk-historicos"
@@ -135,6 +131,10 @@
     {
       "dia": "2026-12-26",
       "slug": "046-futuro"
+    },
+    {
+      "dia": "2026-12-27",
+      "slug": "047-premios-kpop"
     }
   ]
 }

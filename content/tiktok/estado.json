@@ -171,15 +171,19 @@
     {
       "dia": "2026-12-26",
       "slug": "046-futuro"
+    },
+    {
+      "dia": "2026-12-27",
+      "slug": "047-premios-kpop"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-26T06:34:21.645Z",
+  "at": "2026-12-27T06:27:32.143Z",
   "ultimo": {
-    "dia": "2026-12-26",
-    "slug": "046-futuro",
-    "publish_id": "p_inbox_url~v2.7723496896190302214",
+    "dia": "2026-12-27",
+    "slug": "047-premios-kpop",
+    "publish_id": "p_inbox_url~v2.7723866296185587730",
     "tiktok_status": "SEND_TO_USER_INBOX"
   },
   "motivo": "ya-enviado-hoy",
