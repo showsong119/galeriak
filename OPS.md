@@ -15,3 +15,6 @@
 ## 매일 (예약 작업)
 - `CURATOR.md`대로 후보를 `deals/inbox/`에 올림 → 봇이 `needs_review=true`로 게시 (관리자 화면 '검토 필요'에 표시)
 - 게시 결과(`deals/last-run.json`)를 운영실 `deals`에 `{date, title, asin, price, status:"게시됨", url}`로 기록
+
+## 변경 기록
+- 2026-12-28: 사용자 지시 — GaleríaK 게시물(캡션·스크립트·핫딜 글)에서 해시태그 목록의 마지막 해시태그를 뺀다. 자동으로 해시태그를 붙이는 `scripts/gen-sns.py`의 `TAGS`를 마지막 태그(#kpopmexico) 제외로 수정(→ /sns/ 문구·틱톡 받은편지함 문구에 반영). `drafts/sns/` 초안도 같은 규칙.

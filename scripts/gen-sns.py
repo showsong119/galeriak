@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / 'content/diario'
-TAGS = '#coreano #aprendecoreano #kpop #kdrama #kpopmexico'  # máx. 5 hashtags (pedido del usuario 2026-11-11)
+TAGS = ' '.join('#coreano #aprendecoreano #kpop #kdrama #kpopmexico'.split()[:-1])  # máx. 5 hashtags (pedido 2026-11-11); se omite el último hashtag (pedido 2026-12-28)
 
 
 def leer(carpeta):
