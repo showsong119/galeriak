@@ -1,25 +1,20 @@
 {
-  "dia": "2026-12-27",
-  "slug": "047-premios-kpop",
-  "titulo": "Coreano del día #47: 시상식, 대상 y 신인상 — el coreano de los premios K-Pop",
-  "texto": "📚 Coreano del día #47: 시상식, 대상 y 신인상 — el coreano de los premios K-Pop\n\n대상 축하해요! (daesang chukahaeyo!) = ¡Felicidades por el gran premio!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
-  "img": "/img/sns/047-premios-kpop/01.jpg",
+  "dia": "2026-12-28",
+  "slug": "048-ano-nuevo-amanecer",
+  "titulo": "Coreano del día #48: 해돋이 y 떡국 — así empieza el año nuevo en Corea",
+  "texto": "📚 Coreano del día #48: 해돋이 y 떡국 — así empieza el año nuevo en Corea\n\n🐯 Bomi: 해가 떴다! (haega tteotda!) — ¡Ya salió el sol!\n🐰 Dali: 소원 빌었어? (sowon bireosseo?) — ¿Ya pediste tu deseo?\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama #kpopmexico",
+  "img": "/img/sns/048-ano-nuevo-amanecer/01.jpg",
   "fotos": [
-    "/img/sns/047-premios-kpop/01.jpg",
-    "/img/sns/047-premios-kpop/02.jpg",
-    "/img/sns/047-premios-kpop/03.jpg",
-    "/img/sns/047-premios-kpop/04.jpg",
-    "/img/sns/047-premios-kpop/05.jpg",
-    "/img/sns/047-premios-kpop/06.jpg",
-    "/img/sns/047-premios-kpop/07.jpg",
-    "/img/sns/047-premios-kpop/08.jpg",
-    "/img/sns/047-premios-kpop/09.jpg"
+    "/img/sns/048-ano-nuevo-amanecer/01.jpg",
+    "/img/sns/048-ano-nuevo-amanecer/02.jpg",
+    "/img/sns/048-ano-nuevo-amanecer/03.jpg",
+    "/img/sns/048-ano-nuevo-amanecer/04.jpg",
+    "/img/sns/048-ano-nuevo-amanecer/05.jpg",
+    "/img/sns/048-ano-nuevo-amanecer/06.jpg",
+    "/img/sns/048-ano-nuevo-amanecer/07.jpg",
+    "/img/sns/048-ano-nuevo-amanecer/08.jpg"
   ],
   "enviados": [
-    {
-      "dia": "2026-11-24",
-      "slug": "015-sageuk-historicos"
-    },
     {
       "dia": "2026-11-25",
       "slug": "016-presentarte"
@@ -135,6 +130,10 @@
     {
       "dia": "2026-12-27",
       "slug": "047-premios-kpop"
+    },
+    {
+      "dia": "2026-12-28",
+      "slug": "048-ano-nuevo-amanecer"
     }
   ]
 }
