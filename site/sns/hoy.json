@@ -1,25 +1,21 @@
 {
-  "dia": "2026-12-29",
-  "slug": "049-chat-coreano",
-  "titulo": "Coreano del día #49: ㅋㅋㅋ, ㅠㅠ y ㅇㅋ — cómo se chatea en coreano",
-  "texto": "📚 Coreano del día #49: ㅋㅋㅋ, ㅠㅠ y ㅇㅋ — cómo se chatea en coreano\n\n웃겨 ㅋㅋㅋ (utgyeo kekeke) = ¡Qué risa, jajaja!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama",
-  "img": "/img/sns/049-chat-coreano/01.jpg",
+  "dia": "2026-12-30",
+  "slug": "050-parrilla-coreana",
+  "titulo": "Coreano del día #50: 고깃집, 쌈 y 2인분 — cómo pedir en una parrilla coreana",
+  "texto": "📚 Coreano del día #50: 고깃집, 쌈 y 2인분 — cómo pedir en una parrilla coreana\n\n2인분 주세요! (iinbun juseyo!) = ¡Dos porciones, por favor!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama",
+  "img": "/img/sns/050-parrilla-coreana/01.jpg",
   "fotos": [
-    "/img/sns/049-chat-coreano/01.jpg",
-    "/img/sns/049-chat-coreano/02.jpg",
-    "/img/sns/049-chat-coreano/03.jpg",
-    "/img/sns/049-chat-coreano/04.jpg",
-    "/img/sns/049-chat-coreano/05.jpg",
-    "/img/sns/049-chat-coreano/06.jpg",
-    "/img/sns/049-chat-coreano/07.jpg",
-    "/img/sns/049-chat-coreano/08.jpg",
-    "/img/sns/049-chat-coreano/09.jpg"
+    "/img/sns/050-parrilla-coreana/01.jpg",
+    "/img/sns/050-parrilla-coreana/02.jpg",
+    "/img/sns/050-parrilla-coreana/03.jpg",
+    "/img/sns/050-parrilla-coreana/04.jpg",
+    "/img/sns/050-parrilla-coreana/05.jpg",
+    "/img/sns/050-parrilla-coreana/06.jpg",
+    "/img/sns/050-parrilla-coreana/07.jpg",
+    "/img/sns/050-parrilla-coreana/08.jpg",
+    "/img/sns/050-parrilla-coreana/09.jpg"
   ],
   "enviados": [
-    {
-      "dia": "2026-11-26",
-      "slug": "017-suneung-suerte"
-    },
     {
       "dia": "2026-11-27",
       "slug": "018-roles-grupo"
@@ -135,6 +131,10 @@
     {
       "dia": "2026-12-29",
       "slug": "049-chat-coreano"
+    },
+    {
+      "dia": "2026-12-30",
+      "slug": "050-parrilla-coreana"
     }
   ]
 }

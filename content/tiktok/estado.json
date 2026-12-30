@@ -183,15 +183,19 @@
     {
       "dia": "2026-12-29",
       "slug": "049-chat-coreano"
+    },
+    {
+      "dia": "2026-12-30",
+      "slug": "050-parrilla-coreana"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-29T07:37:56.268Z",
+  "at": "2026-12-30T07:10:30.688Z",
   "ultimo": {
-    "dia": "2026-12-29",
-    "slug": "049-chat-coreano",
-    "publish_id": "p_inbox_url~v2.7724626568366098453",
+    "dia": "2026-12-30",
+    "slug": "050-parrilla-coreana",
+    "publish_id": "p_inbox_url~v2.7724990533738973205",
     "tiktok_status": "SEND_TO_USER_INBOX"
   },
   "motivo": "ya-enviado-hoy",
