@@ -1,25 +1,20 @@
 {
-  "dia": "2026-12-30",
-  "slug": "050-parrilla-coreana",
-  "titulo": "Coreano del día #50: 고깃집, 쌈 y 2인분 — cómo pedir en una parrilla coreana",
-  "texto": "📚 Coreano del día #50: 고깃집, 쌈 y 2인분 — cómo pedir en una parrilla coreana\n\n2인분 주세요! (iinbun juseyo!) = ¡Dos porciones, por favor!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama",
-  "img": "/img/sns/050-parrilla-coreana/01.jpg",
+  "dia": "2026-12-31",
+  "slug": "051-kdrama-fantasia",
+  "titulo": "Coreano del día #51: 귀신, 도깨비 y 구미호 — el coreano de los K-Dramas de fantasía",
+  "texto": "📚 Coreano del día #51: 귀신, 도깨비 y 구미호 — el coreano de los K-Dramas de fantasía\n\n🐯 Bomi: 귀신이다! (gwisinida!) — ¡Es un fantasma!\n🐰 Dali: 나야, 달이! (naya, Dali!) — ¡Soy yo, Dali!\n\nLa lección completa, con ejemplos y mini reto, está gratis en GaleríaK 👉 galeriakmx.com (link en la bio)\n\n¿Ya sabes tu nivel de coreano? Haz el examen gratis en la web 🐯🐰\n\n#coreano #aprendecoreano #kpop #kdrama",
+  "img": "/img/sns/051-kdrama-fantasia/01.jpg",
   "fotos": [
-    "/img/sns/050-parrilla-coreana/01.jpg",
-    "/img/sns/050-parrilla-coreana/02.jpg",
-    "/img/sns/050-parrilla-coreana/03.jpg",
-    "/img/sns/050-parrilla-coreana/04.jpg",
-    "/img/sns/050-parrilla-coreana/05.jpg",
-    "/img/sns/050-parrilla-coreana/06.jpg",
-    "/img/sns/050-parrilla-coreana/07.jpg",
-    "/img/sns/050-parrilla-coreana/08.jpg",
-    "/img/sns/050-parrilla-coreana/09.jpg"
+    "/img/sns/051-kdrama-fantasia/01.jpg",
+    "/img/sns/051-kdrama-fantasia/02.jpg",
+    "/img/sns/051-kdrama-fantasia/03.jpg",
+    "/img/sns/051-kdrama-fantasia/04.jpg",
+    "/img/sns/051-kdrama-fantasia/05.jpg",
+    "/img/sns/051-kdrama-fantasia/06.jpg",
+    "/img/sns/051-kdrama-fantasia/07.jpg",
+    "/img/sns/051-kdrama-fantasia/08.jpg"
   ],
   "enviados": [
-    {
-      "dia": "2026-11-27",
-      "slug": "018-roles-grupo"
-    },
     {
       "dia": "2026-11-28",
       "slug": "019-como-te-sientes"
@@ -135,6 +130,10 @@
     {
       "dia": "2026-12-30",
       "slug": "050-parrilla-coreana"
+    },
+    {
+      "dia": "2026-12-31",
+      "slug": "051-kdrama-fantasia"
     }
   ]
 }
