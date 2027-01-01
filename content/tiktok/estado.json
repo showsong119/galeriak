@@ -191,15 +191,19 @@
     {
       "dia": "2026-12-31",
       "slug": "051-kdrama-fantasia"
+    },
+    {
+      "dia": "2027-01-01",
+      "slug": "052-negacion-an-mot"
     }
   ],
   "status": "enviado",
   "scope": "user.info.basic,video.upload",
-  "at": "2026-12-31T07:13:48.114Z",
+  "at": "2027-01-01T07:34:17.642Z",
   "ultimo": {
-    "dia": "2026-12-31",
-    "slug": "051-kdrama-fantasia",
-    "publish_id": "p_inbox_url~v2.7725362389134166036",
+    "dia": "2027-01-01",
+    "slug": "052-negacion-an-mot",
+    "publish_id": "p_inbox_url~v2.7725738642609637397",
     "tiktok_status": "SEND_TO_USER_INBOX"
   },
   "motivo": "ya-enviado-hoy",
