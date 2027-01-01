@@ -80,8 +80,8 @@
 | 22 | retinol-coreano | retinol coreano para principiantes (retinol o retinal, cómo empezar) | K-Beauty | ✅ 2026-12-25 |
 | 23 | edad-coreana | edad coreana: cómo se calcula / cuántos años tengo en Corea | Coreano | ✅ 2026-12-29 |
 | 24 | tteokbokki-receta | cómo hacer tteokbokki casero (ingredientes que se consiguen en México) | Corea | ✅ 2026-12-29 |
-| 25 | seollal-ano-nuevo-coreano | Seollal: año nuevo coreano qué es y cómo se celebra (fecha sólo con fuente oficial, p. ej. VisitKorea) | Corea | ⏳ |
-| 26 | tonico-coreano | tónico coreano para qué sirve y cómo usarlo | K-Beauty | ⏳ |
+| 25 | seollal-ano-nuevo-coreano | Seollal: año nuevo coreano qué es y cómo se celebra (fecha sólo con fuente oficial, p. ej. VisitKorea) | Corea | ✅ 2027-01-01 |
+| 26 | tonico-coreano | tónico coreano para qué sirve y cómo usarlo | K-Beauty | ✅ 2027-01-01 |
 | 27 | acido-hialuronico-coreano | ácido hialurónico coreano para qué sirve en la cara | K-Beauty | ⏳ |
 | 28 | japchae-receta | cómo hacer japchae casero (fideos de camote, ingredientes que se consiguen en México) | Corea | ⏳ |
 | 29 | cushion-coreano | cushion coreano qué es y cómo se usa (sin precios ni tiendas inventadas) | K-Beauty | ⏳ |
